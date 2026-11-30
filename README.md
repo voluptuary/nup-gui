@@ -1,3 +1,4 @@
+[![Sponsor voluptuary](https://img.shields.io/badge/Sponsor-voluptuary-%23EA4AAA?style=flat&logo=github-sponsors)](https://github.com/sponsors/voluptuary)
 # NUP - NX Package Format
 
 A container for unencrypted Nintendo Switch / Switch 2 game dumps. 
